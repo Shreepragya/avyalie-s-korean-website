@@ -23,14 +23,14 @@ export const SITE_CONFIG = {
     teachingModeNote: 'Online Live Batches & Guided Practice',
   },
 
+  
   images: {
-   
-  images:  {
     instructorPortrait: `${import.meta.env.BASE_URL}assets/images/awyaya-chaturvedi-hanbok.jpeg`,
     heroCourtyard: `${import.meta.env.BASE_URL}src/assets/images/hanok_courtyard_hero_1796715783917.jpg`,
     woodenLattice: `${import.meta.env.BASE_URL}src/assets/images/hanok_wooden_lattice_1796715783707.jpg`,
     studyDesk: `${import.meta.env.BASE_URL}src/assets/images/korean_study_desk_1796715785867.jpg`,
     dancheongEaves: `${import.meta.env.BASE_URL}src/assets/images/dancheong_eaves_detail_1796715784091.jpg`,
   },
+
 
 } as const;

@@ -7,14 +7,18 @@ export const SITE_CONFIG = {
   tagline: 'Discover Korean. Experience the Culture. Master the Language.',
   instructorName: 'Awyaya Chaturvedi',
 
-  forms: {
-    basicCourseUrl:
-      'https://docs.google.com/forms/d/e/1FAIpQLSfHJvHjYPOoKDT-OI23hQ-5B-pTv6d6JgmypNywe62gd8fGLg/closedform?utm_source=ig&utm_medium=social&utm_content=link_in_bio',
-    topikIIUrl:
-      'https://docs.google.com/forms/d/e/1FAIpQLSfHJvHjYPOoKDT-OI23hQ-5B-pTv6d6JgmypNywe62gd8fGLg/closedform?utm_source=ig&utm_medium=social&utm_content=link_in_bio',
-    generalEnquiryUrl:
-      'https://docs.google.com/forms/d/e/1FAIpQLSfHJvHjYPOoKDT-OI23hQ-5B-pTv6d6JgmypNywe62gd8fGLg/closedform?utm_source=ig&utm_medium=social&utm_content=link_in_bio',
-  },
+  
+forms: {
+  basicCourseUrl:
+    'https://docs.google.com/forms/d/e/1FAIpQLSeK4Zrc0NaAXoGFNuWNvBDhWSVel0X1oPpoFTIFJn9ssOxxTQ/viewform?usp=dialog',
+
+  topikIIUrl:
+    'https://docs.google.com/forms/d/e/1FAIpQLSfHJvHjYPOoKDT-OI23hQ-5B-pTv6d6JgmypNywe62gd8fGLg/closedform?utm_source=ig&utm_medium=social&utm_content=link_in_bio',
+
+  generalEnquiryUrl:
+    'https://docs.google.com/forms/d/e/1FAIpQLSeK4Zrc0NaAXoGFNuWNvBDhWSVel0X1oPpoFTIFJn9ssOxxTQ/viewform?usp=dialog',
+},
+
 
   contact: {
     instagramHandle: '@avyalily',

@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Noto Serif KR", Georgia, serif;
+  --font-sans: "DM Sans", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --font-kr: "Noto Serif KR", "Noto Sans KR", serif;
+  --font-kr-sans: "Noto Sans KR", "DM Sans", sans-serif;
+
+  --color-hanji: #F4EFE5;
+  --color-hanji-light: #FAF8F2;
+  --color-hanji-border: #DFD8CA;
+  --color-ink: #252723;
+  --color-ink-muted: #555851;
+  --color-jade: #345747;
+  --color-jade-dark: #264235;
+  --color-dancheong: #A64B3C;
+  --color-brass: #B99A62;
+  --color-muted-blue: #526F8C;
+  --color-ochre: #D9A84E;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F4EFE5;
+    color: #252723;
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #A64B3C;
+    outline-offset: 3px;
+  }
+}
+
+/* Subtle traditional Hanji paper grain + Korean lattice background pattern */
+.hanji-surface {
+  background-color: #F4EFE5;
+  background-image:
+    radial-gradient(rgba(185, 154, 98, 0.08) 1px, transparent 0),
+    radial-gradient(rgba(37, 39, 35, 0.03) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+.changsal-grid {
+  background-image:
+    linear-gradient(to right, rgba(185, 154, 98, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(185, 154, 98, 0.14) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Scroll reveal using compositor-only properties */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 550ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

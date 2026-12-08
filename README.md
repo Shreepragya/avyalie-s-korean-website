@@ -1,3 +1,27 @@
+
+# Avyalie's Korean
+
+A Korean language learning website presenting the instructor, courses, teaching approach and Korean culture.
+
+## Live Website
+
+https://shreepragya.github.io/avyalie-s-korean-website/
+
+## Repository
+
+https://github.com/Shreepragya/avyalie-s-korean-website
+
+## Built With
+
+- React
+- TypeScript
+- Vite
+- CSS
+- GitHub
+- GitHub Actions
+- GitHub Pages
+
+
 # Avyalie's Korean
 
 **Discover Korean. Experience the Culture. Master the Language.**

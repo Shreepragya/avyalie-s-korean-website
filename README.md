@@ -65,8 +65,6 @@ The instructor portrait is stored at:
 ```text
 public/assets/images/awyaya-chaturvedi-hanbok.jpeg
 ```
-*(Or update `SITE_CONFIG.images.instructorPortrait` in `src/config/siteConfig.ts` to match your chosen filename.)*
-
 ---
 
 ## Local Development
